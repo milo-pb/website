@@ -15,7 +15,7 @@ body {
 /* ── Card layout ── */
 
 .hero {
-  padding: 24px 0;
+  padding: 24px 0 12px;
 }
 
 .inner {
@@ -229,7 +229,7 @@ ul.dash li::before {
 
 @media (min-width: 640px) {
   .hero {
-    padding: 60px 0;
+    padding: 60px 0 30px;
   }
 
   .inner {
