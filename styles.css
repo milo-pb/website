@@ -285,7 +285,7 @@ ul.dash li::before {
     display: block;
     width: 146px;
     height: 146px;
-    margin: -24px 0 8px;
+    margin: -13px 0 5px;
     border-radius: 50%;
     object-fit: cover;
   }
