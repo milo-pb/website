@@ -24,7 +24,7 @@ body {
   margin: 0 auto;
   background: #f0f2f7;
   border-radius: 8px;
-  padding: 24px 20px 64px;
+  padding: 24px 20px 42px;
   position: relative;
 }
 
@@ -233,7 +233,7 @@ ul.dash li::before {
   }
 
   .inner {
-    padding: 40px 40px 64px;
+    padding: 40px 40px 42px;
   }
 
   h1 {
