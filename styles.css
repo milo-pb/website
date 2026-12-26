@@ -167,11 +167,6 @@ ul.dash {
   margin: 0 0 1em;
 }
 
-/* A line that introduces a dash list sits close to it. */
-p.list-intro {
-  margin-bottom: 0.35em;
-}
-
 ul.dash li {
   padding-left: 1.25em;
   margin-bottom: 0.5em;
