@@ -1,4 +1,4 @@
-/* Poppins is loaded from <link> tags in each page's <head> (weights 200, 400, and 200 italic). */
+/* Poppins is loaded from <link> tags in each page's <head> (weights 200, 300, 400, and 300 italic). */
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -7,7 +7,7 @@ body {
   padding: 0;
   background: #fcfcfa;
   font-family: 'Poppins', sans-serif;
-  font-weight: 200;
+  font-weight: 300;
   color: #000;
   -webkit-font-smoothing: antialiased;
 }
@@ -204,7 +204,7 @@ ul.dash li::before {
 
 .section-title {
   font-size: 1em;
-  font-weight: 200;
+  font-weight: 300;
   font-style: italic;
   margin: 0.6em 0 0.5em;
   display: inline-block;
@@ -232,8 +232,11 @@ ul.dash li::before {
     padding: 60px 0 30px;
   }
 
+  /* Same height on every page (that of the longest, other research), so the
+     wavy edge stays put when moving between pages. */
   .inner {
     padding: 40px 40px 50px;
+    min-height: 814px;
   }
 
   h1 {
