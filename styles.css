@@ -232,11 +232,8 @@ ul.dash li::before {
     padding: 60px 0 30px;
   }
 
-  /* Same height on every page (that of the longest, other research), so the
-     wavy edge stays put when moving between pages. */
   .inner {
     padding: 40px 40px 50px;
-    min-height: 814px;
   }
 
   h1 {
