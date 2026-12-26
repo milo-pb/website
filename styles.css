@@ -1,4 +1,4 @@
-/* Poppins is loaded from <link> tags in each page's <head> (weights 200, 300, 400, and 300 italic). */
+/* Poppins is loaded from <link> tags in each page's <head> (weights 200, 300, 500, and 300 italic). */
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -105,7 +105,7 @@ nav ul li a {
   text-decoration: none;
   color: #481ac2;
   font-size: 0.9em;
-  font-weight: 400;
+  font-weight: 500;
   text-transform: lowercase;
   white-space: nowrap;
   background-image: url("data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'><path d='M0,12 C40,2 160,18 200,12' stroke='%23481ac2' stroke-width='2.5' fill='none' stroke-linecap='round'/></svg>");
