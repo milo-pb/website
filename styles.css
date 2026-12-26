@@ -200,6 +200,14 @@ ul.dash li::before {
   color: #333;
 }
 
+/* Smaller line under a paper, e.g. a related tool. */
+.paper .extra {
+  display: block;
+  margin-top: 0.15em;
+  font-size: 0.85em;
+  color: #333;
+}
+
 /* ── Section titles ── */
 
 .section-title {
